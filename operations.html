@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>닥터가든 관리자 운영 설정</title>
+    <link rel="stylesheet" href="./assets/styles/admin.css" />
+  </head>
+  <body class="admin-body" data-page="operations">
+    <div class="admin-shell">
+      <div class="sidebar-backdrop" data-backdrop></div>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-header">
+          <div class="brand-mark">D</div>
+          <div class="brand-copy">
+            <span class="brand-eyebrow">Administrator</span>
+            <span class="brand-title">Doctorgarden CMS</span>
+          </div>
+          <button class="sidebar-toggle" type="button" data-sidebar-toggle>≡</button>
+        </div>
+        <nav class="nav-section">
+          <h2 class="nav-section-title">운영</h2>
+          <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" data-nav="dashboard" href="./dashboard.html"><span class="nav-icon">◌</span><span class="nav-copy"><span class="nav-label">대시보드</span><span class="nav-meta">실시간 운영 요약</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="zones" href="./zones.html"><span class="nav-icon">▣</span><span class="nav-copy"><span class="nav-label">구역 운영</span><span class="nav-meta">환경·장비 상태</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="crops" href="./crops.html"><span class="nav-icon">◎</span><span class="nav-copy"><span class="nav-label">작물 관리</span><span class="nav-meta">배치·생육·수확</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="alerts" href="./alerts.html"><span class="nav-icon">◇</span><span class="nav-copy"><span class="nav-label">알림 센터</span><span class="nav-meta">이상 징후·긴급 대응</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="operations" href="./operations.html"><span class="nav-icon">✦</span><span class="nav-copy"><span class="nav-label">운영 설정</span><span class="nav-meta">공지·정책·리포트</span></span></a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="sidebar-meta">자동화 14개, 예약 공지 2건, 리포트 배포 규칙 5개</p>
+          <span class="sidebar-footnote">닥터가든 운영팀</span>
+        </div>
+      </aside>
+
+      <div class="content-shell" data-content-shell>
+        <header class="topbar">
+          <div class="topbar-group">
+            <button class="menu-button mobile-only" type="button" data-mobile-toggle>≡</button>
+            <div>
+              <h1 class="page-heading" data-page-title>운영 설정</h1>
+              <p class="page-subtitle" data-page-subtitle>공지, 자동화 정책, 리포트 배포 기준을 관리합니다.</p>
+            </div>
+          </div>
+          <div class="topbar-group">
+            <span class="status-pill"><span class="status-dot"></span>예약 공지 2건</span>
+            <a class="icon-button" href="./index.html" aria-label="로그아웃">↗</a>
+          </div>
+        </header>
+
+        <main class="content-inner">
+          <section class="split-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">핵심 운영 정책</h2>
+                  <p class="panel-description">공지, 자동화, 리포트 정책 중 운영자가 자주 손대는 항목입니다.</p>
+                </div>
+              </div>
+              <ul class="list">
+                <li class="list-item"><div><span class="list-title">주말 점검 공지</span><span class="list-meta">03/15 09:00 발송 예정</span></div><span class="badge badge-blue">예약됨</span></li>
+                <li class="list-item"><div><span class="list-title">고온 경보 자동 티켓 생성</span><span class="list-meta">5분 지속 시 운영 채널 전송</span></div><span class="badge badge-green">정상</span></li>
+                <li class="list-item"><div><span class="list-title">주간 수확 리포트</span><span class="list-meta">매주 금요일 19:00 배포</span></div><span class="badge badge-blue">활성</span></li>
+                <li class="list-item"><div><span class="list-title">관수 점검 체크리스트</span><span class="list-meta">월/수/금 오전 점검</span></div><span class="badge badge-orange">검토중</span></li>
+              </ul>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">운영 액션</h2>
+                  <p class="panel-description">빈도가 높은 설정 작업을 빠르게 실행할 수 있습니다.</p>
+                </div>
+              </div>
+              <div class="hero-actions" style="margin-top: 0;">
+                <button class="btn btn-primary" type="button">공지 등록</button>
+                <button class="btn btn-secondary" type="button">자동화 규칙 추가</button>
+                <button class="btn btn-ghost" type="button">리포트 기준 수정</button>
+              </div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./assets/scripts/admin.js"></script>
+  </body>
+</html>

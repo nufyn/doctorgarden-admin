@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>닥터가든 관리자 로그인</title>
+    <link rel="stylesheet" href="./assets/styles/admin.css" />
+  </head>
+  <body class="admin-body">
+    <main class="auth-shell">
+      <section class="auth-panel">
+        <div>
+          <span class="hero-eyebrow">DOCTORGARDEN CMS</span>
+          <h1 class="auth-title">닥터가든 운영팀 전용 관리자 시스템</h1>
+          <p class="auth-copy">
+            분리된 관리자 저장소에서 시설 운영, 작물 상태, 이상 알림을 빠르게 관리하기 위한
+            HTML/CSS/JS 기반 운영 콘솔입니다.
+          </p>
+        </div>
+
+        <section class="auth-card">
+          <span class="hero-eyebrow">관리자 로그인</span>
+          <h2 class="auth-title">오늘의 재배 운영 현황을 확인하세요</h2>
+          <p class="auth-note">
+            현재는 관리자 화면 구조와 운영 UX에 집중한 첫 버전입니다. 로그인 후 대시보드와 주요 운영
+            페이지를 바로 확인할 수 있습니다.
+          </p>
+
+          <form class="form-grid" data-login-form>
+            <label>
+              <span class="field-label">이메일</span>
+              <input class="field-input" type="email" value="admin@doctorgarden.kr" />
+            </label>
+            <label>
+              <span class="field-label">비밀번호</span>
+              <input class="field-input" type="password" value="password" />
+              <p class="field-help">실제 인증 API 연결 전까지는 데모 로그인 흐름으로 동작합니다.</p>
+            </label>
+            <div class="auth-footer">
+              <button class="btn btn-primary" type="submit">관리자 시스템 입장</button>
+              <a class="btn btn-ghost" href="https://github.com/nufyn/Doctorgarden">메인 서비스 저장소</a>
+            </div>
+          </form>
+        </section>
+      </section>
+
+      <aside class="auth-panel auth-visual">
+        <div>
+          <span class="hero-eyebrow">운영 요약</span>
+          <h2 class="auth-title">시설 운영, 작물 관리, 이상 대응을 한 화면에서</h2>
+          <p class="auth-copy">
+            구역 상태 확인, 환경 경보 대응, 수확 일정 관리, 운영 공지 반영까지
+            닥터가든 운영 흐름을 빠르게 정리할 수 있도록 설계했습니다.
+          </p>
+        </div>
+
+        <div class="auth-kpis">
+          <article class="auth-kpi">
+            <strong>18</strong>
+            <span>즉시 확인 알림</span>
+          </article>
+          <article class="auth-kpi">
+            <strong>27</strong>
+            <span>오늘 예정 작업</span>
+          </article>
+          <article class="auth-kpi">
+            <strong>12</strong>
+            <span>활성 재배 구역</span>
+          </article>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="./assets/scripts/admin.js"></script>
+  </body>
+</html>

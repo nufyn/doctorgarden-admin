@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>닥터가든 관리자 작물 관리</title>
+    <link rel="stylesheet" href="./assets/styles/admin.css" />
+  </head>
+  <body class="admin-body" data-page="crops">
+    <div class="admin-shell">
+      <div class="sidebar-backdrop" data-backdrop></div>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-header">
+          <div class="brand-mark">D</div>
+          <div class="brand-copy">
+            <span class="brand-eyebrow">Administrator</span>
+            <span class="brand-title">Doctorgarden CMS</span>
+          </div>
+          <button class="sidebar-toggle" type="button" data-sidebar-toggle>≡</button>
+        </div>
+        <nav class="nav-section">
+          <h2 class="nav-section-title">운영</h2>
+          <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" data-nav="dashboard" href="./dashboard.html"><span class="nav-icon">◌</span><span class="nav-copy"><span class="nav-label">대시보드</span><span class="nav-meta">실시간 운영 요약</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="zones" href="./zones.html"><span class="nav-icon">▣</span><span class="nav-copy"><span class="nav-label">구역 운영</span><span class="nav-meta">환경·장비 상태</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="crops" href="./crops.html"><span class="nav-icon">◎</span><span class="nav-copy"><span class="nav-label">작물 관리</span><span class="nav-meta">배치·생육·수확</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="alerts" href="./alerts.html"><span class="nav-icon">◇</span><span class="nav-copy"><span class="nav-label">알림 센터</span><span class="nav-meta">이상 징후·긴급 대응</span></span></a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="operations" href="./operations.html"><span class="nav-icon">✦</span><span class="nav-copy"><span class="nav-label">운영 설정</span><span class="nav-meta">공지·정책·리포트</span></span></a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="sidebar-meta">활성 배치 38개, 이번 주 수확 6개, 재파종 예정 4개</p>
+          <span class="sidebar-footnote">닥터가든 운영팀</span>
+        </div>
+      </aside>
+
+      <div class="content-shell" data-content-shell>
+        <header class="topbar">
+          <div class="topbar-group">
+            <button class="menu-button mobile-only" type="button" data-mobile-toggle>≡</button>
+            <div>
+              <h1 class="page-heading" data-page-title>작물 관리</h1>
+              <p class="page-subtitle" data-page-subtitle>재배 배치, 생육 단계, 수확 일정을 운영 관점에서 관리합니다.</p>
+            </div>
+          </div>
+          <div class="topbar-group">
+            <span class="status-pill"><span class="status-dot"></span>수확 예정 6배치</span>
+            <a class="icon-button" href="./index.html" aria-label="로그아웃">↗</a>
+          </div>
+        </header>
+
+        <main class="content-inner">
+          <section class="metrics-grid">
+            <article class="metric-card">
+              <span class="metric-label">활성 배치</span>
+              <strong class="metric-value">38</strong>
+              <span class="metric-meta">생육 안정 31개</span>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">이번 주 수확량</span>
+              <strong class="metric-value">412kg</strong>
+              <span class="metric-meta">전주 대비 +8%</span>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">재파종 예정</span>
+              <strong class="metric-value">4</strong>
+              <span class="metric-meta">다음 주 월요일 시작</span>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">생육 경고</span>
+              <strong class="metric-value">3</strong>
+              <span class="metric-meta">환경 편차 기반</span>
+            </article>
+          </section>
+
+          <section class="table-card" style="margin-top: 18px;">
+            <div class="table-header">
+              <div>
+                <h2 class="table-title">재배 배치 목록</h2>
+                <p class="panel-description">운영자가 생육 단계와 수확 일정을 빠르게 파악할 수 있게 구성했습니다.</p>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>배치</th>
+                    <th>작물</th>
+                    <th>구역</th>
+                    <th>파종일</th>
+                    <th>예상 수확</th>
+                    <th>상태</th>
+                    <th>담당</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="table-strong">BATCH-2403-01</span><span class="table-sub">로메인 3차</span></td>
+                    <td>로메인</td>
+                    <td>B-03</td>
+                    <td>03/01</td>
+                    <td>03/18</td>
+                    <td><span class="badge badge-blue">수확 임박</span></td>
+                    <td>로운</td>
+                  </tr>
+                  <tr>
+                    <td><span class="table-strong">BATCH-2403-04</span><span class="table-sub">버터헤드 2차</span></td>
+                    <td>버터헤드</td>
+                    <td>C-01</td>
+                    <td>03/04</td>
+                    <td>03/24</td>
+                    <td><span class="badge badge-orange">생육 점검</span></td>
+                    <td>스캇</td>
+                  </tr>
+                  <tr>
+                    <td><span class="table-strong">BATCH-2402-12</span><span class="table-sub">케일 육묘</span></td>
+                    <td>케일</td>
+                    <td>A-02</td>
+                    <td>02/28</td>
+                    <td>03/21</td>
+                    <td><span class="badge badge-green">정상</span></td>
+                    <td>테드</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./assets/scripts/admin.js"></script>
+  </body>
+</html>
